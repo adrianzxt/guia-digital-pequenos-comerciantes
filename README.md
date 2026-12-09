@@ -1,27 +1,29 @@
-# Guia Digital para Pequenos Negócios
+Este site faz parte de um projeto acadêmico de desenvolvimento web. A ideia é reunir informações sobre ferramentas digitais e algumas dificuldades que pequenos comerciantes podem encontrar ao começar a usá-las.
 
-Site em HTML e Tailwind CSS para apresentar barreiras, possíveis caminhos, ferramentas digitais e referências para pequenos negócios.
+O conteúdo está dividido nestas páginas:
+
+- **Início:** apresenta o objetivo do guia.
+- **Barreiras:** fala sobre dificuldades culturais, técnicas e financeiras.
+- **Possíveis caminhos:** reúne sugestões para lidar com essas dificuldades.
+- **Ferramentas:** apresenta opções para gestão, divulgação e vendas.
+- **Referências:** lista os materiais consultados.
 
 ## Tecnologias
 
-- HTML
-- Tailwind CSS 4
-- CLI do Tailwind para compilar o CSS
+Usei HTML e Tailwind CSS. O site não tem JavaScript próprio.
 
-O site não usa JavaScript próprio. Os links, o menu, o botão de voltar ao topo, o compartilhamento e as perguntas expansíveis funcionam com HTML e recursos do navegador.
+## Para abrir o site
 
-## Estrutura
+Na pasta do projeto, instale as dependências e gere o CSS:
 
-- `src/index.html`: página inicial
-- `src/pages/`: páginas do guia
-- `src/input.css`: entrada do Tailwind
-- `src/output.css`: CSS compilado
+```bash
+npm install
+npm run build
+```
 
-## Como abrir
+Depois, abra `src/index.html` no navegador. Também é possível usar o Live Server do VS Code.
 
-1. Abra o terminal na pasta do projeto.
-2. Instale as dependências com `npm install`.
-3. Gere o CSS com `npm run build`.
-4. Abra `src/index.html` no navegador ou use o Live Server.
+Para recompilar o CSS automaticamente enquanto faz alterações, execute:
 
-Para recompilar automaticamente enquanto edita, use `npm run watch`.
+```bash
+npm run watch
