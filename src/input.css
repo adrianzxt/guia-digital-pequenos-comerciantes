@@ -1,0 +1,9 @@
+@import "tailwindcss" source(none);
+
+/* Arquivos HTML que o Tailwind deve analisar para gerar output.css. */
+@source "./index.html";
+@source "./pages";
+
+@theme {
+  --font-sans: "Atkinson Hyperlegible", Arial, sans-serif;
+}
